@@ -388,3 +388,7 @@
   .wa-float b{ font-size:14px; }
   .wa-float small{ font-size:11px; color:rgba(255,255,255,.7); }
   @media (max-width:560px){ .wa-float{ right:12px; bottom:12px; padding:10px 14px 10px 12px; } .wa-float small{ display:none; } }
+
+  .fr-faq details{ background:#fff; border:1px solid var(--line); border-radius:12px; padding:14px 18px; margin-bottom:10px; }
+  .fr-faq summary{ cursor:pointer; font-weight:600; font-size:15px; color:var(--ink); }
+  .fr-faq details p{ margin-top:10px; color:var(--muted); font-size:14.5px; line-height:1.6; }

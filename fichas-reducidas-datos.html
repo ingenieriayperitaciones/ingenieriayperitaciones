@@ -131,6 +131,15 @@
         <textarea id="finalidad" name="finalidad" rows="3" style="resize:vertical;"></textarea>
       </fieldset>
 
+      <fieldset>
+        <legend>Envío de la ficha a la ITV (opcional)</legend>
+        <label class="fr-check"><input type="checkbox" id="itv_envio" name="itv_envio"><span>Autorizo que enviéis la ficha directamente a la ITV.</span></label>
+        <label for="itv_estacion">Nombre o localidad de la estación ITV</label>
+        <input id="itv_estacion" name="itv_estacion" type="text">
+        <label for="itv_email">Correo de la estación ITV</label>
+        <input id="itv_email" name="itv_email" type="email">
+      </fieldset>
+
       <input type="checkbox" id="botcheck" style="display:none;">
       <button type="submit">Enviar datos</button>
       <p id="fr-status" style="margin-top:14px;font-size:14px;" role="status"></p>
@@ -206,7 +215,7 @@
         vin:f.vin.value, matricula:f.matricula.value, marca:f.marca.value, modelo:f.modelo.value,
         neumaticos:f.neumaticos.value, caja:f.caja.value, provincia:f.provincia.value,
         luces:vals('luces'), original:f.original.value, accesorios:vals('accesorios'),
-        accesorios_detalle:f.accesorios_detalle.value, reformas:f.reformas.value, finalidad:f.finalidad.value }) })
+        accesorios_detalle:f.accesorios_detalle.value, reformas:f.reformas.value, finalidad:f.finalidad.value + (document.getElementById('itv_envio').checked ? '\n\nENVIO DIRECTO A LA ITV: SI. Estacion: ' + f.itv_estacion.value + '. Correo: ' + f.itv_email.value : '') }) })
       .then(function(r){ return r.json(); })
       .then(function(j){
         if (j.ok){ status.style.color = '#1a7f37'; status.textContent = 'Datos recibidos. Ahora sube las fotos y la documentación en la carpeta del email. En cuanto lo tengamos todo, empezamos.'; form.reset(); }
