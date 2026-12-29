@@ -333,7 +333,7 @@
       max-height:0; overflow:hidden; transition: max-height .25s ease;
       box-shadow: 0 12px 24px rgba(20,40,80,0.08);
     }
-    header nav.open{ max-height:420px; }
+    header nav.open{ max-height:900px; }
     header nav ul{ display:flex; flex-direction:column; gap:0; padding: 6px 24px 18px; }
     header nav ul li{ border-top:1px solid var(--line); }
     header nav ul li:first-child{ border-top:none; }
@@ -448,3 +448,26 @@
   @media (max-width:880px){
     .hero2-bg{ background:linear-gradient(180deg,rgba(10,20,40,.1) 0,rgba(10,20,40,.1) 120px,#0A1428 345px),url('hero-evo.jpg?v=1') 50% -70px/125% auto no-repeat,#0A1428; }
   }
+
+
+  /* Cabecera: acciones y desplegable de servicios */
+  .nav-actions{ display:flex; align-items:center; gap:10px; }
+  .nav-wa{ display:inline-flex; align-items:center; gap:8px; padding:12px 18px; border-radius:3px; background:var(--blue); color:#fff; text-decoration:none; font-size:13px; font-weight:600; letter-spacing:.07em; text-transform:uppercase; transition:background .15s ease; }
+  .nav-wa svg{ color:#25D366; flex-shrink:0; }
+  .nav-wa:hover{ background:var(--blue-dark); }
+  nav .has-sub{ position:relative; padding:28px 0; }
+  nav .has-sub > a::after{ content:''; display:inline-block; width:6px; height:6px; margin:0 0 3px 8px; border-right:2px solid currentColor; border-bottom:2px solid currentColor; transform:rotate(45deg); }
+  nav ul.sub{ display:none; position:absolute; top:100%; left:-20px; min-width:310px; background:#fff; border:1px solid var(--line); border-top:3px solid var(--amber); box-shadow:0 18px 36px rgba(16,30,58,.14); padding:6px 0; flex-direction:column; gap:0; z-index:70; }
+  nav .has-sub:hover > ul.sub, nav .has-sub:focus-within > ul.sub{ display:flex; }
+  nav ul.sub li + li{ border-top:1px solid #E6EAF1; }
+  nav ul.sub a{ display:block; padding:13px 22px; font-size:15px; font-weight:500; color:var(--ink); }
+  nav ul.sub a:hover{ background:var(--blue-soft); color:var(--blue); }
+  @media (max-width:880px){
+    .nav-wa{ display:none; }
+    nav .has-sub{ padding:0; }
+    nav .has-sub > a::after{ display:none; }
+    nav ul.sub, nav .has-sub:hover > ul.sub{ display:flex; position:static; min-width:0; border:0; box-shadow:none; padding:0 0 8px 14px; }
+    header nav ul.sub li{ border-top:0; }
+    header nav ul.sub a{ padding:9px 2px; font-size:14.5px; color:var(--muted); }
+  }
+  @media (min-width:881px){ header nav > ul{ align-items:center; } }
