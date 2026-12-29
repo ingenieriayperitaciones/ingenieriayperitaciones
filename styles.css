@@ -444,9 +444,9 @@
   }
 
   /* Portada con fotografía */
-  .hero2-bg{ background:linear-gradient(90deg,#0A1428 0%,#0A1428 38%,rgba(10,20,40,.38) 62%,rgba(10,20,40,0) 100%),url('hero-evo.jpg?v=2') right center/auto 100% no-repeat,#0A1428; }
+  .hero2-bg{ background:linear-gradient(90deg,#0A1428 0%,#0A1428 38%,rgba(10,20,40,.38) 62%,rgba(10,20,40,0) 100%),url('hero-evo.jpg?v=3') right center/auto 100% no-repeat,#0A1428; }
   @media (max-width:880px){
-    .hero2-bg{ background:linear-gradient(180deg,rgba(10,20,40,.1) 0,rgba(10,20,40,.1) 120px,#0A1428 345px),url('hero-evo.jpg?v=2') 50% -70px/125% auto no-repeat,#0A1428; }
+    .hero2-bg{ background:linear-gradient(180deg,rgba(10,20,40,.1) 0,rgba(10,20,40,.1) 120px,#0A1428 345px),url('hero-evo.jpg?v=3') 50% -70px/125% auto no-repeat,#0A1428; }
   }
 
 
