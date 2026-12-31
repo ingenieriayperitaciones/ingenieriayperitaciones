@@ -10,6 +10,7 @@ El despacho no depende de aseguradoras, talleres ni vendedores: su función es a
 
 - [Inicio](https://ingenieriayperitaciones.com/): servicios periciales, proceso de trabajo, zona de cobertura, preguntas frecuentes y contacto.
 - [Reclamar a la aseguradora](https://ingenieriayperitaciones.com/reclamar-a-la-aseguradora.html): informes periciales para reclamaciones a aseguradoras por pérdida total, daños propios (art. 38 LCS) y accidentes con culpable, con plazos y preguntas frecuentes.
+- [Siniestro total y valor venal](https://ingenieriayperitaciones.com/siniestro-total-valor-venal.html): qué hacer si la aseguradora declara siniestro total y ofrece poco, diferencia entre valor venal y de mercado, perjudicado frente a daños propios.
 - [Reformas y homologación](https://ingenieriayperitaciones.com/reformas.html): proyectos técnicos para la homologación de reformas de vehículos.
 - [Acerca de](https://ingenieriayperitaciones.com/acerca-de.html): quiénes somos y nuestro enfoque.
 - [Aviso legal](https://ingenieriayperitaciones.com/aviso-legal.html)
