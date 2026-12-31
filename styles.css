@@ -471,3 +471,12 @@
     header nav ul.sub a{ padding:9px 2px; font-size:14.5px; color:var(--muted); }
   }
   @media (min-width:881px){ header nav > ul{ align-items:center; } }
+
+
+  /* Portada: dos entradas */
+  .hero2-entries{ display:flex; flex-direction:column; gap:10px; }
+  .hero2-entries a{ display:flex; align-items:center; justify-content:space-between; gap:16px; padding:16px 20px; border:1.5px solid #D5DCE7; border-radius:3px; text-decoration:none; color:var(--blue); transition:border-color .15s ease, background .15s ease; }
+  .hero2-entries a:hover{ border-color:var(--blue); background:var(--blue-soft); }
+  .hero2-entries b{ display:block; font-size:14px; font-weight:600; letter-spacing:.08em; text-transform:uppercase; margin-bottom:3px; }
+  .hero2-entries small{ display:block; font-size:14.5px; color:var(--muted); line-height:1.35; }
+  .hero2-entries i{ font-style:normal; font-size:22px; color:var(--amber-dark); flex-shrink:0; }
